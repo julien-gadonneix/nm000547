@@ -19,7 +19,8 @@
   "SourceDatasets": [
     {
       "URL": "https://zenodo.org/records/14785479",
-      "DOI": "doi:10.5281/zenodo.14785479"
+      "DOI": "10.5281/zenodo.14785479",
+      "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
