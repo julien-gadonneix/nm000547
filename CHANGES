@@ -1,5 +1,5 @@
 1.0.3 2026-12-23
-  - README "What the data are": the sub-bike recordings (sheet Fig.9) are vastus lateralis muscle measurements, as the article abstract states (receipt in code/receipts).
+  - README: new section "Measurement site of the sub-bike recordings": they are vastus lateralis muscle measurements, as the article abstract states (receipt in code/receipts).
   - Version in dataset_description.json set to 1.0.3 (was 1.0.2).
 
 1.0.2 2026-11-29
