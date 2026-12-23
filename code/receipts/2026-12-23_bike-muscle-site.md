@@ -2,6 +2,8 @@
 
 **Claim.** The sub-bike01..03 recordings (sheet Fig.9, outdoor bike riding) were measured on the vastus lateralis muscle, not the head, as the source article's abstract states; on `main` no README line or sub-bike sidecar says so.
 
+`participants.tsv` `measurement_site` carries the same fact; sub-sat's `head` is the README's description of sheet Fig8 (head StO2 as the data channel).
+
 **Source.**
 - Article: Lacerenza et al. 2020, Biomed. Opt. Express, doi:10.1364/boe.403327 (PMC7587270), abstract as served by Europe PMC: `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1364/boe.403327&resultType=core&format=json`, saved on 2026-12-23, sha256 109f7c295d17562db4beaa6338027fadd8673d4db9a8ae80a176a15c7c4bab81. The README already ties sheet Fig.9 to this article's outdoor bike riding protocol.
 - nm000547 `main`: 1d2ddb89b9cbefb4950b8872e72567179dcac162 (README.md, participants.tsv, every sub-bike `*_nirs.json` and `*_channels.tsv`). No annexed content was read.

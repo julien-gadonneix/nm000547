@@ -14,7 +14,7 @@ This BIDS-NIRS conversion holds 6 recording(s) from 6 participant label(s). Data
 - Sheet Fig8 (caption: 'Each column of the grid plot is referred to one volunteer and shows saturation behavior of the three investigated regions'): head StO2 (%) as the data channel; arm StO2 and SpO2 as aux channels -> sub-sat01..03.
 
 ## Measurement site of the sub-bike recordings (added in 1.0.3)
-The sub-bike01..03 recordings (sheet Fig.9) are muscle, not brain, measurements: the article abstract describes "outdoor bike riding (vastus lateralis muscle monitoring)" (details: `code/receipts/2026-12-23_bike-muscle-site.md`).
+The sub-bike01..03 recordings (sheet Fig.9) are muscle, not brain, measurements: the article abstract describes "outdoor bike riding (vastus lateralis muscle monitoring)" (details: `code/receipts/2026-12-23_bike-muscle-site.md`). `participants.tsv` gives the site of every participant (`measurement_site`).
 
 ## What was changed in conversion
 - Spreadsheet columns converted to SNIRF; values unchanged.
